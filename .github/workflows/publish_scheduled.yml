@@ -225,7 +225,7 @@ jobs:
           echo "message=GitHub workflow is failing on ${{ github.repository }} - failed jobs: ${failed_jobs}" >> $GITHUB_OUTPUT
 
       - name: Notify workflow failure
-        uses: spacelift-io/public-shared-actions/actions/notify-workflow-failure@main
+        uses: spacelift-io/public-shared-actions/actions/notify-workflow-failure@326ab1f0ca4f0b47e452c09939b25cee65ff07cc # main
         with:
           github_token: ${{ github.token }}
           slack_bot_token: ${{ secrets.SLACK_BOT_TOKEN }}
